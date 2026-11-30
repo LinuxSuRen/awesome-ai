@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-137-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-140-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,10 +18,10 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
 - 🛠️ [Develop Tool](#develop-tool)（29）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（64）
+- 🎁 [Other](#other)（66）
 - 🔍 [Search](#search)（7）
 - 🌐 [Search Engine](#search-engine)（4）
-- 🎨 [Text to Image](#text-to-image)（11）
+- 🎨 [Text to Image](#text-to-image)（12）
 
 
 <a id="chatbot"></a>
@@ -108,7 +108,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(64)
+## 🎁 Other(66)
 
 > 其他实用 AI 服务
 
@@ -151,6 +151,7 @@
 | [LyricFast](https://lyricfast.com/) | Cody |
 | [Magic Hour](https://magichour.ai/) | Magic Hour |
 | [MeetNewAI](https://meetnewai.com/) | Kai |
+| [Motion Transfer](https://motiontransfer.app/) | Motion Transfer |
 | [NeverApply](https://neverapply.co) |  |
 | [objekto.io](https://objekto.io/en) | Arsène Huot |
 | [pitchboom.io](https://pitchboom.io) | Arsène Huot |
@@ -163,6 +164,7 @@
 | [Remio](https://remio.ai/) |  |
 | [Room Meadow](https://roommeadow.com/ai-room-redesign) |  |
 | [SameMuse](https://samemuse.com/) | Cody |
+| [Santa Visit Video](https://santavisitvideo.com/) | Santa Visit Video |
 | [Screenpipe](https://screenpipe.com/) | Screenpipe |
 | [Seedance Now](https://seedancenow.com/) | Seedance Now |
 | [SocialEcho](https://www.socialecho.cn/) | SocialEcho |
@@ -207,7 +209,7 @@
 | [FindAIforWork](https://findaiforwork.com) | FindAIforWork |
 
 <a id="text-to-image"></a>
-## 🎨 Text to Image(11)
+## 🎨 Text to Image(12)
 
 > 文本生成图像
 
@@ -221,6 +223,7 @@
 | [Lunalisa](https://luna-lisa.art) | Lunalisa |
 | [MakeImg](https://makeimg.ai/) | MakeImg |
 | [ModelSnap](https://modelsnap.app/) | Cody |
+| [Nor Canvas](https://norcanvas.com/) |  |
 | [Pixwit](https://pixwit.ai/) | Pixwit |
 | [Rao Edits](https://raoedits.top/) |  |
 | [Raphael](https://raphael.app) | Raphael AI |
