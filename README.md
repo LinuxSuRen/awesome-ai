@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-140-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-144-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（13）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（29）
+- 🛠️ [Develop Tool](#develop-tool)（32）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（66）
+- 🎁 [Other](#other)（67）
 - 🔍 [Search](#search)（7）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（12）
@@ -60,7 +60,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(29)
+## 🛠️ Develop Tool(32)
 
 > 面向开发者的效率工具
 
@@ -78,6 +78,7 @@
 | [CurlShot](https://curlshot.com) | CurlShot |
 | [deed.page](https://deed.page) | Avatar 8 LLC |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Jang Trịnh |
+| [Fork (fork.zone)](https://fork.zone) | Fork |
 | [Kite](https://kite.new) | Kite |
 | [Listen Hub](https://listenhub.ai/zh/app/home) |  |
 | [looot](https://looot.ai) | looot |
@@ -88,10 +89,12 @@
 | [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) |  |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Orkas-AI |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
+| [Sandscale](https://sandscale.dev) | Sandscale |
 | [SkillHub](https://skillhub.cn) | 唐可创研 |
 | [SoloPup Memory (public beta)](https://github.com/OakcoderX/solopup-memory) | OakcoderX |
 | [System One API](https://system-one.dev/en) | System One |
 | [Tale](https://github.com/tale-project/tale) | Tale |
+| [ViralForge](https://github.com/fendouai/ViralForge) |  |
 | [Xquik](https://docs.xquik.com/) | Xquik |
 | [YingTu](https://yingtu.ai/en) | YingTu |
 | [YYLO](https://github.com/yylo-dev/yylo) | yylo-dev |
@@ -108,7 +111,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(66)
+## 🎁 Other(67)
 
 > 其他实用 AI 服务
 
@@ -170,7 +173,7 @@
 | [SocialEcho](https://www.socialecho.cn/) | SocialEcho |
 | [StudyArena](https://studyarena.com) |  |
 | [TattooTryOn](https://tattootryon.app/) | Harry Fu |
-| [Telo](https://blynkai.app/telo/) | BlynkAI |
+| [Telo](https://telo.blynkai.app/) | BlynkAI |
 | [Tudo](https://blynkai.app/tudo/) | BlynkAI |
 | [Twistavo](https://twistavo.com/) | AZERIA IT |
 | [Vaneform](https://vaneform.com/) | Kai |
@@ -179,6 +182,7 @@
 | [Vidney](https://vidney.ai/) |  |
 | [Watch YouTube Highlights](https://funcove.dev/watchhighlights/) | FunCove |
 | [Wavegrain](https://wavegrain.com/) | Wavegrain |
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) |  |
 | [WizGenerator Story Generator](https://wizgenerator.com/tools/story-generator/) |  |
 
 <a id="search"></a>
