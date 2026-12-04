@@ -71,7 +71,7 @@
 | [ai-commit](https://github.com/insulineru/ai-commit) |  |
 | [aicommits](https://github.com/Nutlope/aicommits) |  |
 | [Aident Loadout](https://aident.ai) | Aident AI |
-| [Apidly Cloud](https://apidly.com) | Apidly |
+| [Apidly](https://apidly.com) | Apidly |
 | [Better Agent](https://github.com/ofekron/better-agent) |  |
 | [CloudGPU](https://cloudgpu.app) | CloudGPU |
 | [CoderPlan](https://coderplan.ai) | CoderPlan |
