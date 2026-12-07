@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-146-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-150-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（13）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（33）
+- 🛠️ [Develop Tool](#develop-tool)（34）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（68）
+- 🎁 [Other](#other)（71）
 - 🔍 [Search](#search)（7）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（12）
@@ -60,7 +60,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(33)
+## 🛠️ Develop Tool(34)
 
 > 面向开发者的效率工具
 
@@ -84,6 +84,7 @@
 | [Listen Hub](https://listenhub.ai/zh/app/home) |  |
 | [looot](https://looot.ai) | looot |
 | [码思Code](https://www.marscode.cn/) |  |
+| [Meimaobing](https://meimaobing.ai) | Meimaobing |
 | [MoeRouter](https://moerouter.com/) | NOEDGEAI LIMITED |
 | [No Stairs Please](https://nostairsplease.com/mcp) | No Stairs Please |
 | [NotFair](https://github.com/nowork-studio/NotFair) | nowork-studio |
@@ -112,7 +113,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(68)
+## 🎁 Other(71)
 
 > 其他实用 AI 服务
 
@@ -120,8 +121,10 @@
 |---|---|
 | [AI Face Shape Detector](https://aifaceshapedetector.net/) | AI Face Shape Detector |
 | [AIImageChanger.app](https://aiimagechanger.app/) |  |
+| [AlphaOSINT Google AI Overview MCP for AI agents](https://apify.com/johnvc/google-ai-overview-api) | AlphaOSINT |
 | [AlphaOSINT Google Jobs](https://apify.com/johnvc/google-jobs-scraper) | AlphaOSINT |
 | [AlphaOSINT YouTube Transcripts](https://apify.com/johnvc/youtubetranscripts) | AlphaOSINT |
+| [Animate4Me](https://animate4me.com) | Animate4Me |
 | [AppScreen](https://appscreen.pro) | Intenseloop |
 | [artgen](https://artgen.net/en/tools/image-to-pixel-art) | artgen |
 | [Aurcue](https://www.aurcue.com) |  |
@@ -155,6 +158,7 @@
 | [LyricFast](https://lyricfast.com/) | Cody |
 | [Magic Hour](https://magichour.ai/) | Magic Hour |
 | [MeetNewAI](https://meetnewai.com/) | Kai |
+| [MimikFlow](https://mimikflow.com) | DanMind SASU |
 | [Motion Transfer](https://motiontransfer.app/) | Motion Transfer |
 | [NeverApply](https://neverapply.co) |  |
 | [objekto.io](https://objekto.io/en) | Arsène Huot |
