@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-144-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-146-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（13）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（32）
+- 🛠️ [Develop Tool](#develop-tool)（33）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（67）
+- 🎁 [Other](#other)（68）
 - 🔍 [Search](#search)（7）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（12）
@@ -60,7 +60,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(32)
+## 🛠️ Develop Tool(33)
 
 > 面向开发者的效率工具
 
@@ -79,6 +79,7 @@
 | [deed.page](https://deed.page) | Avatar 8 LLC |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Jang Trịnh |
 | [Fork (fork.zone)](https://fork.zone) | Fork |
+| [Free LLM API Hub](https://freellmapihub.com/) | pacocartones |
 | [Kite](https://kite.new) | Kite |
 | [Listen Hub](https://listenhub.ai/zh/app/home) |  |
 | [looot](https://looot.ai) | looot |
@@ -111,7 +112,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(67)
+## 🎁 Other(68)
 
 > 其他实用 AI 服务
 
@@ -171,6 +172,7 @@
 | [Screenpipe](https://screenpipe.com/) | Screenpipe |
 | [Seedance Now](https://seedancenow.com/) | Seedance Now |
 | [SocialEcho](https://www.socialecho.cn/) | SocialEcho |
+| [Sprites](https://www.sprites.ai) | Sprites AI Inc. |
 | [StudyArena](https://studyarena.com) |  |
 | [TattooTryOn](https://tattootryon.app/) | Harry Fu |
 | [Telo](https://telo.blynkai.app/) | BlynkAI |
