@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-150-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-152-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（13）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（34）
+- 🛠️ [Develop Tool](#develop-tool)（35）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（71）
+- 🎁 [Other](#other)（72）
 - 🔍 [Search](#search)（7）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（12）
@@ -60,7 +60,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(34)
+## 🛠️ Develop Tool(35)
 
 > 面向开发者的效率工具
 
@@ -90,6 +90,7 @@
 | [NotFair](https://github.com/nowork-studio/NotFair) | nowork-studio |
 | [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) |  |
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Orkas-AI |
+| [OursMeme Perpetual DEX MCP](https://ours.meme/en/agent) | OursMeme |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
 | [Sandscale](https://sandscale.dev) | Sandscale |
 | [SkillHub](https://skillhub.cn) | 唐可创研 |
@@ -113,7 +114,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(71)
+## 🎁 Other(72)
 
 > 其他实用 AI 服务
 
@@ -142,6 +143,7 @@
 | [Doc2X](https://doc2x.noedgeai.com/) | NoEdgeAI |
 | [EarlyLore](https://earlylore.com/) | Kai |
 | [EasySociable](https://easysociable.com/?utm_source=linuxsuren-awesome-ai&amp;utm_medium=directory&amp;utm_campaign=backlinks) | EasySociable |
+| [Eventtia MCP](https://www.eventtia.com/mcp-server/) | Eventtia |
 | [FaceRater](https://facerater.io/) |  |
 | [FalcoScan](https://falcoscan.com) | FalcoScan |
 | [Frank AI Researcher](https://www.hifrank.ai/) | hifrank (Prelaunch Group, Inc.) |
