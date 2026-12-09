@@ -7,32 +7,34 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-152-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-163-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
 </div>
 
 ## 目录
-- 💬 [Chatbot](#chatbot)（13）
+- 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（35）
+- 🛠️ [Develop Tool](#develop-tool)（37）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（72）
-- 🔍 [Search](#search)（7）
+- 🎁 [Other](#other)（78）
+- 🔍 [Search](#search)（8）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（12）
 
 
 <a id="chatbot"></a>
-## 💬 Chatbot(13)
+## 💬 Chatbot(15)
 
 > 对话式 AI 助手
 
 | Name | Creator |
 |---|---|
+| [Ask DeedArc](https://deedarc.com/) | DeedArc |
 | [ChatGLM](https://chatglm.cn/) | Unknown |
 | [ChatGPT](https://chat.openai.com/) | OpenAI |
+| [ChatTable](https://github.com/Garyxie-ing/chattable) | Garyxie-ing |
 | [海螺 AI](https://hailuoai.com/) | Unknown |
 | [Honer AI](https://xoner4.github.io/) | HONER |
 | [Kimi](https://kimi.moonshot.cn/) |  |
@@ -60,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(35)
+## 🛠️ Develop Tool(37)
 
 > 面向开发者的效率工具
 
@@ -80,6 +82,7 @@
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Jang Trịnh |
 | [Fork (fork.zone)](https://fork.zone) | Fork |
 | [Free LLM API Hub](https://freellmapihub.com/) | pacocartones |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet |
 | [Kite](https://kite.new) | Kite |
 | [Listen Hub](https://listenhub.ai/zh/app/home) |  |
 | [looot](https://looot.ai) | looot |
@@ -93,6 +96,7 @@
 | [OursMeme Perpetual DEX MCP](https://ours.meme/en/agent) | OursMeme |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
 | [Sandscale](https://sandscale.dev) | Sandscale |
+| [Scavenger Security Labs](https://api.leanupjs.org/docs) | Sora |
 | [SkillHub](https://skillhub.cn) | 唐可创研 |
 | [SoloPup Memory (public beta)](https://github.com/OakcoderX/solopup-memory) | OakcoderX |
 | [System One API](https://system-one.dev/en) | System One |
@@ -114,13 +118,14 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(72)
+## 🎁 Other(78)
 
 > 其他实用 AI 服务
 
 | Name | Creator |
 |---|---|
 | [AI Face Shape Detector](https://aifaceshapedetector.net/) | AI Face Shape Detector |
+| [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix) | ZeroBox |
 | [AIImageChanger.app](https://aiimagechanger.app/) |  |
 | [AlphaOSINT Google AI Overview MCP for AI agents](https://apify.com/johnvc/google-ai-overview-api) | AlphaOSINT |
 | [AlphaOSINT Google Jobs](https://apify.com/johnvc/google-jobs-scraper) | AlphaOSINT |
@@ -152,16 +157,20 @@
 | [GetYouTubeTranscript](https://getyoutubetranscript.com) | GetYouTubeTranscript |
 | [Headshot Photo Check MCP](https://www.profilfoto-ki.de/mcp) | ST-Automatisierung |
 | [Hellomatik](https://hellomatik.com) | Hellomatik |
+| [HumanPen](https://humanpen.net) | HumanPen |
 | [Image Describer](https://imagedescriber.dev) |  |
 | [Imagera](https://imagera.ai/) | Imagera |
 | [ImagineYourBook](https://www.imagineyourbook.com/) | ImagineYourBook |
+| [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) | Improvado |
 | [InnerCanvas](https://innercanvas.app) | InnerCanvas |
 | [kdpbook.io](https://kdpbook.io) | Arsène Huot |
+| [Kleo AI](https://kleooai.com) | Kleo AI |
 | [LyricFast](https://lyricfast.com/) | Cody |
 | [Magic Hour](https://magichour.ai/) | Magic Hour |
 | [MeetNewAI](https://meetnewai.com/) | Kai |
 | [MimikFlow](https://mimikflow.com) | DanMind SASU |
 | [Motion Transfer](https://motiontransfer.app/) | Motion Transfer |
+| [NeuPortal](https://neuportal.ai) | NeuPortal |
 | [NeverApply](https://neverapply.co) |  |
 | [objekto.io](https://objekto.io/en) | Arsène Huot |
 | [pitchboom.io](https://pitchboom.io) | Arsène Huot |
@@ -177,6 +186,7 @@
 | [Santa Visit Video](https://santavisitvideo.com/) | Santa Visit Video |
 | [Screenpipe](https://screenpipe.com/) | Screenpipe |
 | [Seedance Now](https://seedancenow.com/) | Seedance Now |
+| [Sitewalk - Technical SEO Audit &amp; Monitoring in ChatGPT](https://sitewalkseo.com/) | Sitewalk |
 | [SocialEcho](https://www.socialecho.cn/) | SocialEcho |
 | [Sprites](https://www.sprites.ai) | Sprites AI Inc. |
 | [StudyArena](https://studyarena.com) |  |
@@ -194,13 +204,14 @@
 | [WizGenerator Story Generator](https://wizgenerator.com/tools/story-generator/) |  |
 
 <a id="search"></a>
-## 🔍 Search(7)
+## 🔍 Search(8)
 
 > AI 驱动的垂直搜索
 
 | Name | Creator |
 |---|---|
 | [AISO Tools](https://aisotools.com) |  |
+| [AITrustList](https://aitrustlist.com) | Crownbyte LTD |
 | [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) |  |
 | [CheapCarRent Search](https://cheapcarent.com/developers) | CheapCarRent |
 | [CodeTrendy](https://codetrendy.com) | CodeTrendy |
