@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-163-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-167-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（37）
+- 🛠️ [Develop Tool](#develop-tool)（39）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（78）
+- 🎁 [Other](#other)（80）
 - 🔍 [Search](#search)（8）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（12）
@@ -62,7 +62,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(37)
+## 🛠️ Develop Tool(39)
 
 > 面向开发者的效率工具
 
@@ -80,9 +80,11 @@
 | [CurlShot](https://curlshot.com) | CurlShot |
 | [deed.page](https://deed.page) | Avatar 8 LLC |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Jang Trịnh |
+| [Dex Liquidity Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/dex-liquidity-research-mcp) | OpenAny |
 | [Fork (fork.zone)](https://fork.zone) | Fork |
 | [Free LLM API Hub](https://freellmapihub.com/) | pacocartones |
 | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | IMBAwallet |
+| [KDP Preflight MCP](https://github.com/xiaomo945/kdp-preflight-mcp) | Xiao Mo |
 | [Kite](https://kite.new) | Kite |
 | [Listen Hub](https://listenhub.ai/zh/app/home) |  |
 | [looot](https://looot.ai) | looot |
@@ -118,7 +120,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(78)
+## 🎁 Other(80)
 
 > 其他实用 AI 服务
 
@@ -197,6 +199,8 @@
 | [Vaneform](https://vaneform.com/) | Kai |
 | [Vedic Astrology Chart](https://vedicastrologychart.net) |  |
 | [Video Upscaler](https://videoupscaler.video) |  |
+| [VideoTranslator AI](https://videotranslatorai.com) | VideoTranslator AI |
+| [Vidmoat](https://www.vidmoat.com) | Buzz Innovations Ltd |
 | [Vidney](https://vidney.ai/) |  |
 | [Watch YouTube Highlights](https://funcove.dev/watchhighlights/) | FunCove |
 | [Wavegrain](https://wavegrain.com/) | Wavegrain |
