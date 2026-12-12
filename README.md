@@ -107,6 +107,7 @@
 | [ViralForge](https://github.com/fendouai/ViralForge) |  |
 | [Xquik](https://docs.xquik.com/) | Xquik |
 | [YingTu](https://yingtu.ai/en) | YingTu |
+| [YPipe](https://ypipe.com/) | iunera |
 | [YYLO](https://github.com/yylo-dev/yylo) | yylo-dev |
 
 <a id="local"></a>
