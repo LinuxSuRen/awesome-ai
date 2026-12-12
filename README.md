@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-167-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-172-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,12 +16,12 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（15）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（6）
-- 🛠️ [Develop Tool](#develop-tool)（39）
+- 🛠️ [Develop Tool](#develop-tool)（40）
 - 🏠 [Local](#local)（3）
-- 🎁 [Other](#other)（80）
+- 🎁 [Other](#other)（83）
 - 🔍 [Search](#search)（8）
 - 🌐 [Search Engine](#search-engine)（4）
-- 🎨 [Text to Image](#text-to-image)（12）
+- 🎨 [Text to Image](#text-to-image)（13）
 
 
 <a id="chatbot"></a>
@@ -62,12 +62,13 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(39)
+## 🛠️ Develop Tool(40)
 
 > 面向开发者的效率工具
 
 | Name | Creator |
 |---|---|
+| [500Toolbox MCP](https://www.500toolbox.com/api) | Hami Tech |
 | [Agent QA](https://github.com/vostride/agent-qa) | Vostride |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | Haoming Luo |
 | [ai-commit](https://github.com/insulineru/ai-commit) |  |
@@ -120,7 +121,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(80)
+## 🎁 Other(83)
 
 > 其他实用 AI 服务
 
@@ -137,6 +138,8 @@
 | [artgen](https://artgen.net/en/tools/image-to-pixel-art) | artgen |
 | [Aurcue](https://www.aurcue.com) |  |
 | [Barz Studio](https://barzvideo.com/) | Armitage Labs OÜ |
+| [BeatMusic](https://beatmusic.ai) | BeatMusic |
+| [BeatMV](https://beatmv.ai) | BeatMV |
 | [BulkPublish](https://github.com/azeemkafridi/bulkpublish-api) | Azeem Kafridi |
 | [Car Listing Check MCP](https://aicarvideo.com/mcp/) | ST-Automatisierung |
 | [ChatSequel](https://chromewebstore.google.com/detail/cdkihfdcmchokmfbpeglffiiknmmjdcj) | Prax9 |
@@ -157,6 +160,7 @@
 | [Freepost](https://freepost.io) |  |
 | [Genaya](https://www.genaya.com) | Genaya LLC |
 | [GetYouTubeTranscript](https://getyoutubetranscript.com) | GetYouTubeTranscript |
+| [GuruTrans](https://gurutrans.app) | GuruTrans |
 | [Headshot Photo Check MCP](https://www.profilfoto-ki.de/mcp) | ST-Automatisierung |
 | [Hellomatik](https://hellomatik.com) | Hellomatik |
 | [HumanPen](https://humanpen.net) | HumanPen |
@@ -236,7 +240,7 @@
 | [FindAIforWork](https://findaiforwork.com) | FindAIforWork |
 
 <a id="text-to-image"></a>
-## 🎨 Text to Image(12)
+## 🎨 Text to Image(13)
 
 > 文本生成图像
 
@@ -254,6 +258,7 @@
 | [Pixwit](https://pixwit.ai/) | Pixwit |
 | [Rao Edits](https://raoedits.top/) |  |
 | [Raphael](https://raphael.app) | Raphael AI |
+| [Tattoo Stencil Online](https://tattoostencilonline.com/) | Tattoo Stencil Online |
 
 
 [![Star History Chart](https://api.star-history.com/svg?repos=linuxsuren/awesome-ai&amp;type=Date)](https://star-history.com/#linuxsuren/awesome-ai&amp;Date)
