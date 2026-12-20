@@ -120,6 +120,8 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
+| [TheFaceRatio](https://thefaceratio.com/) | Free browser-local 478-landmark facial harmony, face shape, symmetry, golden ratio, and 12-season OKLab color studio (0 KB uploaded for analysis). |
+
 ## 🎁 Other(80)
 
 > 其他实用 AI 服务
