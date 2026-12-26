@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-262-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-263-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -17,7 +17,7 @@
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（98）
-- 🏠 [Local](#local)（7）
+- 🏠 [Local](#local)（8）
 - 🎁 [Other](#other)（108）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
@@ -170,7 +170,7 @@
 | [YYLO](https://github.com/yylo-dev/yylo) | yylo-dev |
 
 <a id="local"></a>
-## 🏠 Local(7)
+## 🏠 Local(8)
 
 > 本地部署与私有化运行
 
@@ -182,6 +182,7 @@
 | [Cue Office](https://cueoffice.ai) | Sophon LLC |
 | [Ollama](https://github.com/ollama/ollama) | Unknown |
 | [OrbitCore AI](https://orbitcoreai.app) | OrbitCore AI |
+| [Refto](https://refto.one/) | ActNow |
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
