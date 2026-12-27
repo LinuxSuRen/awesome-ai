@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-264-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-265-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（98）
 - 🏠 [Local](#local)（8）
-- 🎁 [Other](#other)（109）
+- 🎁 [Other](#other)（110）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -186,7 +186,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(109)
+## 🎁 Other(110)
 
 > 其他实用 AI 服务
 
@@ -294,6 +294,7 @@
 | [VideoTranslator AI](https://videotranslatorai.com) | VideoTranslator AI |
 | [Vidmoat](https://www.vidmoat.com) | Buzz Innovations Ltd |
 | [Vidney](https://vidney.ai/) |  |
+| [VidSoundLab](https://vidsoundlab.com) | VidSoundLab |
 | [VocalMe](https://vocalme.app) | VocalMe |
 | [Warmr](https://warmr.pt-pro.ch/en/) | Pro Digital Services Sàrl |
 | [Watch YouTube Highlights](https://funcove.dev/watchhighlights/) | FunCove |
