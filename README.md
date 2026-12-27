@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-265-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-266-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（98）
 - 🏠 [Local](#local)（8）
-- 🎁 [Other](#other)（110）
+- 🎁 [Other](#other)（111）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -186,7 +186,7 @@
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
 
 <a id="other"></a>
-## 🎁 Other(110)
+## 🎁 Other(111)
 
 > 其他实用 AI 服务
 
@@ -301,6 +301,7 @@
 | [Wavegrain](https://wavegrain.com/) | Wavegrain |
 | [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) |  |
 | [WizGenerator Story Generator](https://wizgenerator.com/tools/story-generator/) |  |
+| [ZeroLog Public Records Observatory MCP](https://records.zerolog.ch/api) | ZeroLog |
 | [ZoneIA](https://zoneia.fr/) | ZoneIA |
 
 <a id="search"></a>
