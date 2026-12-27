@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-266-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-269-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -17,7 +17,7 @@
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（98）
-- 🏠 [Local](#local)（8）
+- 🏠 [Local](#local)（11）
 - 🎁 [Other](#other)（111）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
@@ -170,20 +170,23 @@
 | [YYLO](https://github.com/yylo-dev/yylo) | yylo-dev |
 
 <a id="local"></a>
-## 🏠 Local(8)
+## 🏠 Local(11)
 
 > 本地部署与私有化运行
 
 | Name | Creator |
 |---|---|
+| [AudioSmith](https://actnow.dev/audiosmith) | ActNow |
 | [CanIRunLocal](https://canirunlocal.si) | OnDevice Labs |
 | [ClapClip Transcript](https://www.clapclip.net/transcript) | ClapClip |
 | [Cue by Sophon](https://heycue.io) | Sophon LLC |
 | [Cue Office](https://cueoffice.ai) | Sophon LLC |
+| [Dicta](https://actnow.dev/dicta) | ActNow |
 | [Ollama](https://github.com/ollama/ollama) | Unknown |
 | [OrbitCore AI](https://orbitcoreai.app) | OrbitCore AI |
 | [Refto](https://refto.one/) | ActNow |
 | [rust-norion](https://github.com/yanghao1143/rust-norion) | yanghao1143 |
+| [VoxtMini](https://actnow.dev/voxtmini) | ActNow |
 
 <a id="other"></a>
 ## 🎁 Other(111)
