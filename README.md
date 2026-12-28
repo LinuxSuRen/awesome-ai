@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-269-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-270-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（98）
 - 🏠 [Local](#local)（11）
-- 🎁 [Other](#other)（111）
+- 🎁 [Other](#other)（112）
 - 🔍 [Search](#search)（9）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（13）
@@ -189,7 +189,7 @@
 | [VoxtMini](https://actnow.dev/voxtmini) | ActNow |
 
 <a id="other"></a>
-## 🎁 Other(111)
+## 🎁 Other(112)
 
 > 其他实用 AI 服务
 
@@ -266,6 +266,7 @@
 | [PDF AI by Sophon](https://sophoninc.com/pdf-ai) | Sophon LLC |
 | [Pepys Transcribe](https://pepys.co/) | Pepys |
 | [pitchboom.io](https://pitchboom.io) | Arsène Huot |
+| [PPCDraft](https://ppcdraft.com/) | PPCDraft |
 | [Prompt Generator](https://trypromptgenerator.com) | Nick Launches |
 | [Pulse](https://pulsecorp.co) | Pulse |
 | [QuestionPunk](https://www.questionpunk.com/) | QuestionPunk |
