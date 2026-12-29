@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-272-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-273-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（98）
+- 🛠️ [Develop Tool](#develop-tool)（99）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（113）
 - 🔍 [Search](#search)（9）
@@ -64,7 +64,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(98)
+## 🛠️ Develop Tool(99)
 
 > 面向开发者的效率工具
 
@@ -74,6 +74,7 @@
 | [A7s Builder](https://builder.a7s.ai/) | A7s.ai |
 | [Actions CI/CD Security &amp; Cost MCP](https://github.com/xiaomo945/actions-cicd-security-cost-mcp) | Flying Hippo |
 | [Adspy (adspy.sh)](https://www.adspy.sh) | BURIZA |
+| [Agent Parts MCP](https://agentparts.dev/data/mcp/) | Agent Parts |
 | [Agent QA](https://github.com/vostride/agent-qa) | Vostride |
 | [agentest](https://github.com/srpadmanabhuni/agentest) | AiEnsured |
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | Haoming Luo |
