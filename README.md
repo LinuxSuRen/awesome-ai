@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-274-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-276-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（100）
+- 🛠️ [Develop Tool](#develop-tool)（102）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（113）
 - 🔍 [Search](#search)（9）
@@ -64,7 +64,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(100)
+## 🛠️ Develop Tool(102)
 
 > 面向开发者的效率工具
 
@@ -134,6 +134,7 @@
 | [Orkas](https://github.com/Orkas-AI/Orkas) | Orkas-AI |
 | [OursMeme Perpetual DEX MCP](https://ours.meme/en/agent) | OursMeme |
 | [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) | Sentinel Governance Ltd |
+| [PageFacet](https://pagefacet.dev) | PageFacet |
 | [PCI DSS Script Inventory MCP](https://github.com/xiaomo945/pci-dss-script-inventory-mcp) | Flying Hippo |
 | [RedactMint](https://redactmint.pages.dev) | Keplerrrrrrrr |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
@@ -146,6 +147,7 @@
 | [Supabase Postgres RLS Linter MCP](https://github.com/xiaomo945/supabase-postgres-rls-linter-mcp) | Flying Hippo |
 | [System One API](https://system-one.dev/en) | System One |
 | [Tale](https://github.com/tale-project/tale) | Tale |
+| [TranscriptFeed](https://transcriptfeed.com/) | TranscriptFeed |
 | [BookClean QBO &amp; Dext OCR Auditor](https://tryouraitools.com/tools/bookclean-qbo-auditor/) | TryOurAITools |
 | [2027 EU GPSR Product Safety Compliance Checker](https://tryouraitools.com/tools/eu-gpsr-compliance-checker/) | TryOurAITools |
 | [EUDRGeo Local EUDR GeoJSON Validator](https://tryouraitools.com/tools/eu-eudr-geojson-validator/) | TryOurAITools |
