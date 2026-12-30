@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-278-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-279-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -19,7 +19,7 @@
 - 🛠️ [Develop Tool](#develop-tool)（103）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（113）
-- 🔍 [Search](#search)（9）
+- 🔍 [Search](#search)（10）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（14）
 
@@ -316,7 +316,7 @@
 | [ZoneIA](https://zoneia.fr/) | ZoneIA |
 
 <a id="search"></a>
-## 🔍 Search(9)
+## 🔍 Search(10)
 
 > AI 驱动的垂直搜索
 
@@ -327,6 +327,7 @@
 | [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) |  |
 | [CheapCarRent Search](https://cheapcarent.com/developers) | CheapCarRent |
 | [CodeTrendy](https://codetrendy.com) | CodeTrendy |
+| [Collective AI Tools](https://collectiveai.tools) | Hanish Rao |
 | [Enhanciar](https://enhanciar.in) | Enhanciar |
 | [Genspark](https://www.genspark.ai/) |  |
 | [IdeaHunter](https://ideahunter.today/) |  |
