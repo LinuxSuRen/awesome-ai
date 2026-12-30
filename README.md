@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-281-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-284-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,9 +16,9 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（105）
+- 🛠️ [Develop Tool](#develop-tool)（107）
 - 🏠 [Local](#local)（12）
-- 🎁 [Other](#other)（113）
+- 🎁 [Other](#other)（114）
 - 🔍 [Search](#search)（10）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（14）
@@ -64,7 +64,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(105)
+## 🛠️ Develop Tool(107)
 
 > 面向开发者的效率工具
 
@@ -138,6 +138,7 @@
 | [Oversia AI Notice](https://github.com/sentinel-governance/ai-notice) | Sentinel Governance Ltd |
 | [PageFacet](https://pagefacet.dev) | PageFacet |
 | [PCI DSS Script Inventory MCP](https://github.com/xiaomo945/pci-dss-script-inventory-mcp) | Flying Hippo |
+| [Plainprobe URL to Markdown](https://apify.com/plainprobe/url-to-markdown) | Plainprobe |
 | [RedactMint](https://redactmint.pages.dev) | Keplerrrrrrrr |
 | [Roblox GUI Maker](https://robloxguimaker.dev/) | Roblox GUI Maker |
 | [Sandscale](https://sandscale.dev) | Sandscale |
@@ -171,6 +172,7 @@
 | [Vibe Dive](https://vibedive.trappist.app) | Trappist |
 | [VibeShip Guard MCP](https://github.com/xiaomo945/vibeship-guard-mcp) | Flying Hippo |
 | [ViralForge](https://github.com/fendouai/ViralForge) |  |
+| [MOTSELL VPS Catalog](https://github.com/motsell/vps-catalog-mcp) | MOTSELL |
 | [Xquik](https://docs.xquik.com/) | Xquik |
 | [YingTu](https://yingtu.ai/en) | YingTu |
 | [YPipe](https://ypipe.com/) | iunera |
@@ -197,7 +199,7 @@
 | [VoxtMini](https://actnow.dev/voxtmini) | ActNow |
 
 <a id="other"></a>
-## 🎁 Other(113)
+## 🎁 Other(114)
 
 > 其他实用 AI 服务
 
@@ -215,6 +217,7 @@
 | [AppScreen](https://appscreen.pro) | Intenseloop |
 | [artgen](https://artgen.net/en/tools/image-to-pixel-art) | artgen |
 | [Aurcue](https://www.aurcue.com) |  |
+| [Automatio](https://automatio.ai) | Automatio |
 | [Barz Studio](https://barzvideo.com/) | Armitage Labs OÜ |
 | [Baywick Property Market](https://www.baywick.co.uk/developers/mcp/) | Baywick |
 | [BeatMusic](https://beatmusic.ai) | BeatMusic |
