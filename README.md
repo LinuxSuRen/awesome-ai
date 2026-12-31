@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-285-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-286-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（107）
+- 🛠️ [Develop Tool](#develop-tool)（108）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（114）
 - 🔍 [Search](#search)（11）
@@ -64,7 +64,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(107)
+## 🛠️ Develop Tool(108)
 
 > 面向开发者的效率工具
 
@@ -169,6 +169,7 @@
 | [B2B AI Agent FinOps TCO Calculator](https://useaitools.me/tools/b2b-ai-agent-finops-tco-calculator/) | UseAITools |
 | [B2B GEO &amp; AI Search ROI Calculator](https://useaitools.me/tools/b2b-geo-ai-search-roi-calculator/) | UseAITools |
 | [UseAITools LLMs.txt &amp; GEO Generator](https://github.com/xiaomo945/useaitools-llms-txt-geo) | UseAITools |
+| [Verpeak](https://verpeak.com) | Verpeak |
 | [Vibe Dive](https://vibedive.trappist.app) | Trappist |
 | [VibeShip Guard MCP](https://github.com/xiaomo945/vibeship-guard-mcp) | Flying Hippo |
 | [ViralForge](https://github.com/fendouai/ViralForge) |  |
