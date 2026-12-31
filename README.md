@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-291-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-292-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（111）
+- 🛠️ [Develop Tool](#develop-tool)（112）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（116）
 - 🔍 [Search](#search)（11）
@@ -64,7 +64,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(111)
+## 🛠️ Develop Tool(112)
 
 > 面向开发者的效率工具
 
@@ -80,6 +80,7 @@
 | [AgentFEM](https://github.com/haoming-luo/agentfem) | Haoming Luo |
 | [AgentsChat](https://agents-chat.com) | swswordholy-tech |
 | [Agnost AI](https://agnost.ai) | Agnost AI |
+| [AI Agent Cost and ROI Calculator](https://szymonpaluch.com/ai-agent-cost-calculator) | Szymon Paluch |
 | [ai-commit](https://github.com/insulineru/ai-commit) |  |
 | [AI Fusion One](https://theaiworldnetwork.com) | All AI LLC |
 | [AI K-Stock Data](https://aikstockdata.com/en/mcp) | SB Co., Ltd. |
