@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-288-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-289-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（109）
+- 🛠️ [Develop Tool](#develop-tool)（110）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（115）
 - 🔍 [Search](#search)（11）
@@ -64,7 +64,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(109)
+## 🛠️ Develop Tool(110)
 
 > 面向开发者的效率工具
 
@@ -175,6 +175,7 @@
 | [VibeShip Guard MCP](https://github.com/xiaomo945/vibeship-guard-mcp) | Flying Hippo |
 | [ViralForge](https://github.com/fendouai/ViralForge) |  |
 | [MOTSELL VPS Catalog](https://github.com/motsell/vps-catalog-mcp) | MOTSELL |
+| [ward](https://whereisdw.github.io/ward/) | Dawon Labs |
 | [Xquik](https://docs.xquik.com/) | Xquik |
 | [YingTu](https://yingtu.ai/en) | YingTu |
 | [YPipe](https://ypipe.com/) | iunera |
