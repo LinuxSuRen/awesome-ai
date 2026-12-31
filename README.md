@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-287-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-288-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（109）
 - 🏠 [Local](#local)（12）
-- 🎁 [Other](#other)（114）
+- 🎁 [Other](#other)（115）
 - 🔍 [Search](#search)（11）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（14）
@@ -201,7 +201,7 @@
 | [VoxtMini](https://actnow.dev/voxtmini) | ActNow |
 
 <a id="other"></a>
-## 🎁 Other(114)
+## 🎁 Other(115)
 
 > 其他实用 AI 服务
 
@@ -299,6 +299,7 @@
 | [Songella](https://songella.com/) | Songella |
 | [SpokesX](https://www.spokesx.com/) | SpokesX |
 | [Sprites](https://www.sprites.ai) | Sprites AI Inc. |
+| [Staila AI Visibility Checker](https://staila.app/ai-visibility-checker?utm_source=github-linuxsuren&amp;utm_medium=github&amp;utm_campaign=staila) | Staila |
 | [StudyArena](https://studyarena.com) |  |
 | [SynthPulse](https://synthpulseai.com) | SynthPulse |
 | [TattooTryOn](https://tattootryon.app/) | Harry Fu |
