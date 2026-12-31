@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-293-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-294-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -19,7 +19,7 @@
 - 🛠️ [Develop Tool](#develop-tool)（112）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（116）
-- 🔍 [Search](#search)（11）
+- 🔍 [Search](#search)（12）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（14）
 
@@ -329,12 +329,13 @@
 | [ZoneIA](https://zoneia.fr/) | ZoneIA |
 
 <a id="search"></a>
-## 🔍 Search(11)
+## 🔍 Search(12)
 
 > AI 驱动的垂直搜索
 
 | Name | Creator |
 |---|---|
+| [AI Agency Search](https://aiagencysearch.com) | Sean Ahern |
 | [AISO Tools](https://aisotools.com) |  |
 | [AITrustList](https://aitrustlist.com) | Crownbyte LTD |
 | [BGPT MCP](https://github.com/connerlambden/bgpt-mcp) |  |
