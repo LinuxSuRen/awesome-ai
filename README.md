@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-284-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-285-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -19,7 +19,7 @@
 - 🛠️ [Develop Tool](#develop-tool)（107）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（114）
-- 🔍 [Search](#search)（10）
+- 🔍 [Search](#search)（11）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（14）
 
@@ -321,7 +321,7 @@
 | [ZoneIA](https://zoneia.fr/) | ZoneIA |
 
 <a id="search"></a>
-## 🔍 Search(10)
+## 🔍 Search(11)
 
 > AI 驱动的垂直搜索
 
@@ -335,6 +335,7 @@
 | [Collective AI Tools](https://collectiveai.tools) | Hanish Rao |
 | [Enhanciar](https://enhanciar.in) | Enhanciar |
 | [Genspark](https://www.genspark.ai/) |  |
+| [HarnessMap](https://harnessmap.dev/) | HarnessMap |
 | [IdeaHunter](https://ideahunter.today/) |  |
 | [MaxGrowth AI Crawler Checker](https://maxgrowth.ai/en/research/ai-crawler-checker.html) | MaxGrowth.ai |
 
