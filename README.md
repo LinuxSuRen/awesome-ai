@@ -7,14 +7,14 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-292-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-293-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
 </div>
 
 ## 目录
-- 💬 [Chatbot](#chatbot)（16）
+- 💬 [Chatbot](#chatbot)（17）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（112）
 - 🏠 [Local](#local)（12）
@@ -25,7 +25,7 @@
 
 
 <a id="chatbot"></a>
-## 💬 Chatbot(16)
+## 💬 Chatbot(17)
 
 > 对话式 AI 助手
 
@@ -39,6 +39,7 @@
 | [Honer AI](https://xoner4.github.io/) | HONER |
 | [Kimi](https://kimi.moonshot.cn/) |  |
 | [零一万物](https://platform.lingyiwanwu.com/playground) | 零一万物 |
+| [QuatroChat](https://quatrochat.com) | QuatroChat |
 | [Seb AI](https://sebaioffical.lovable.app) | Seb AI Inc |
 | [TongYi](https://www.tongyi.com/) | AliYun |
 | [万知](https://www.wanzhi.com/) | 零一万物 |
