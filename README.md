@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-286-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-287-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（16）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（108）
+- 🛠️ [Develop Tool](#develop-tool)（109）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（114）
 - 🔍 [Search](#search)（11）
@@ -64,7 +64,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(108)
+## 🛠️ Develop Tool(109)
 
 > 面向开发者的效率工具
 
@@ -151,6 +151,7 @@
 | [System One API](https://system-one.dev/en) | System One |
 | [TabRetake](https://github.com/gnawbit/tabretake) | gnawbit |
 | [Tale](https://github.com/tale-project/tale) | Tale |
+| [The Late Edition](https://lidnight.app/en/intel/) | Dawon Labs |
 | [TranscriptFeed](https://transcriptfeed.com/) | TranscriptFeed |
 | [BookClean QBO &amp; Dext OCR Auditor](https://tryouraitools.com/tools/bookclean-qbo-auditor/) | TryOurAITools |
 | [2027 EU GPSR Product Safety Compliance Checker](https://tryouraitools.com/tools/eu-gpsr-compliance-checker/) | TryOurAITools |
