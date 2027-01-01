@@ -63,6 +63,7 @@
 | [PzzaCode](https://code.pzza.works) | pzzaworks |
 | [腾讯云 AI 代码助手](https://cloud.tencent.com/product/acc) | Tencent |
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 <a id="develop-tool"></a>
 ## 🛠️ Develop Tool(113)
