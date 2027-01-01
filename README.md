@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-295-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-296-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -18,7 +18,7 @@
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
 - 🛠️ [Develop Tool](#develop-tool)（112）
 - 🏠 [Local](#local)（12）
-- 🎁 [Other](#other)（116）
+- 🎁 [Other](#other)（117）
 - 🔍 [Search](#search)（12）
 - 🌐 [Search Engine](#search-engine)（4）
 - 🎨 [Text to Image](#text-to-image)（15）
@@ -205,7 +205,7 @@
 | [VoxtMini](https://actnow.dev/voxtmini) | ActNow |
 
 <a id="other"></a>
-## 🎁 Other(116)
+## 🎁 Other(117)
 
 > 其他实用 AI 服务
 
@@ -298,6 +298,7 @@
 | [Santa Visit Video](https://santavisitvideo.com/) | Santa Visit Video |
 | [Screenpipe](https://screenpipe.com/) | Screenpipe |
 | [Seonix](https://seonix.ai) | Seonix |
+| [Shelf Travel](https://tripshelf.pages.dev/connect/) | CYSCYS14 |
 | [Sitewalk - Technical SEO Audit &amp; Monitoring in ChatGPT](https://sitewalkseo.com/) | Sitewalk |
 | [SocialEcho](https://www.socialecho.cn/) | SocialEcho |
 | [Songella](https://songella.com/) | Songella |
