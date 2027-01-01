@@ -7,7 +7,7 @@
 
 [![Stars](https://img.shields.io/github/stars/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/stargazers)
 [![Last Commit](https://img.shields.io/github/last-commit/LinuxSuRen/awesome-ai?style=flat-square)](https://github.com/LinuxSuRen/awesome-ai/commits)
-[![Tools](https://img.shields.io/badge/tools-297-blue?style=flat-square)](#目录)
+[![Tools](https://img.shields.io/badge/tools-298-blue?style=flat-square)](#目录)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green?style=flat-square)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
@@ -16,7 +16,7 @@
 ## 目录
 - 💬 [Chatbot](#chatbot)（17）
 - 🧑‍💻 [CodeAssistant](#codeassistant)（7）
-- 🛠️ [Develop Tool](#develop-tool)（112）
+- 🛠️ [Develop Tool](#develop-tool)（113）
 - 🏠 [Local](#local)（12）
 - 🎁 [Other](#other)（118）
 - 🔍 [Search](#search)（12）
@@ -65,7 +65,7 @@
 | [通义灵码](https://www.tongyilingma.com/) | 阿里云 |
 
 <a id="develop-tool"></a>
-## 🛠️ Develop Tool(112)
+## 🛠️ Develop Tool(113)
 
 > 面向开发者的效率工具
 
@@ -100,6 +100,7 @@
 | [deed.page](https://deed.page) | Avatar 8 LLC |
 | [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Jang Trịnh |
 | [Dex Liquidity Research MCP](https://github.com/siopenany/just-mcps/tree/main/packages/dex-liquidity-research-mcp) | OpenAny |
+| [DSH Explore](https://dshapp.ai/) | Beacon AI Labs |
 | [EAA WCAG 2.2 Anti-Overlay Source Linter](https://github.com/xiaomo945/eaa-wcag-source-linter) | Flying Hippo |
 | [Edge Storefront WCAG &amp; Orphan ScriptTag Auditor](https://github.com/xiaomo945/edge-storefront-wcag-scripttag-auditor) | Flying Hippo |
 | [Equibles MCP](https://equibles.com/mcp) | Equibles |
