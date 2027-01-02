@@ -70,6 +70,7 @@
 > 面向开发者的效率工具
 
 | Name | Creator |
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) - Open-source (MIT) local-first MCP server sharing `AGENTS.md`, `SKILL.md` skills, files, and private notes across Claude Code, Cursor, VS Code, and Codex.
 |---|---|
 | [500Toolbox MCP](https://www.500toolbox.com/api) | Hami Tech |
 | [A7s Builder](https://builder.a7s.ai/) | A7s.ai |
